@@ -1,0 +1,6 @@
+.homepage {
+  background-color: black; /* full page background */
+  color: silver; /* default text color for children */
+  min-height: 100vh; /* make it fill screen */
+  padding: 20px;
+}
